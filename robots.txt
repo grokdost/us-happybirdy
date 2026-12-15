@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://us-happybirdy.vercel.app/sitemap.xml
